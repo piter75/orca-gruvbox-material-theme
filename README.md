@@ -16,37 +16,24 @@ share that background. Subtle warm borders separate panels.
 Find **Gruvbox Material for Orca** by **piter75** in Orca's plugin catalog.
 The plugin requires Orca **1.4.245 or newer**.
 
-If the community listing has not appeared yet, install from this Git repository
-through Orca's plugin settings:
+You can also install from this Git repository through Orca's plugin settings:
 
 ```text
 https://github.com/piter75/orca-gruvbox-material-theme
 ```
 
-## Testing the 1.4.246 UI colors
+## UI colors
 
-The `material-ui-tokens` branch is an untagged development preview. It adds:
+Version 1.1.0 adds Material colors for more of Orca's interface:
 
 - Uniform tab backgrounds, normal/muted tab text, and an accent-colored active-tab indicator.
 - Warm split dividers with an accent-colored hover state.
 - Material blue links, green/red diffs, and Material Git file-status colors.
 - Five chart colors: yellow, green, blue, purple, and orange.
 
-Use Orca **1.4.246 or newer** to test these colors. Orca 1.4.245 ignores the new
-UI tokens and retains its existing appearance; chart colors also apply there.
-The manifest keeps the existing minimum version for compatibility.
-
-With this branch checked out, add the repository folder under **Settings →
-Plugins → Development folders…**, or run:
-
-```sh
-orca plugin dev load /path/to/orca-gruvbox-material-theme
-```
-
-The development folder overrides the installed plugin with the same identity.
-Remove it from Development folders, or run `orca plugin dev unload` with the
-same path, to return to the installed catalog release. This preview has no
-version tag and does not update the community catalog.
+Use Orca **1.4.246 or newer** for the expanded UI colors. Orca 1.4.245 ignores
+the new UI tokens and retains its existing appearance; chart colors also apply
+there. The manifest keeps the existing minimum version for compatibility.
 
 Diff line backgrounds use upstream Material diff surfaces in Dark. Light uses
 slightly lighter versions to preserve Orca's required chat-diff contrast.
@@ -59,6 +46,17 @@ terminal palettes retain their existing behavior.
 This repository contains one content-only plugin, with its manifest at the root.
 No build or dependency installation is needed. Normal Git branches and Orca
 worktrees can be used to develop both appearances together.
+
+To preview a local checkout, add the repository folder under **Settings →
+Plugins → Development folders…**, or run:
+
+```sh
+orca plugin dev load /path/to/orca-gruvbox-material-theme
+```
+
+The development folder overrides the installed plugin with the same identity.
+Remove it from Development folders, or run `orca plugin dev unload` with the
+same path, to return to the installed catalog release.
 
 Validate with Orca 1.4.246 or newer:
 
