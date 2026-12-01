@@ -35,8 +35,8 @@ Use Orca **1.4.246 or newer** for the expanded UI colors. Orca 1.4.245 ignores
 the new UI tokens and retains its existing appearance; chart colors also apply
 there. The manifest keeps the existing minimum version for compatibility.
 
-Diff line backgrounds use upstream Material diff surfaces in Dark. Light uses
-slightly lighter versions to preserve Orca's required chat-diff contrast.
+In v1.1.0, Dark uses upstream Material diff surfaces. Light uses slightly
+lighter versions to preserve Orca's required chat-diff contrast.
 Character and gutter tints are derived by Orca from the green/red hues.
 Workspace selection, host badges, chat surfaces, syntax highlighting, and
 terminal palettes retain their existing behavior.
@@ -85,7 +85,11 @@ The `chat-styling` branch previews the following colors in Orca 1.4.285.
 
 Keep **Match terminal interface** off in the chat appearance settings to preview
 these colors with proportional chat text. The editor selection is translucent
-so search matches can show through it.
+so search matches can show through it. Diff line fills are translucent too, so
+Monaco's selection shows through on added and removed lines. On the editor
+background they reproduce the v1.1.0 line colors. Dark uses lower-opacity
+changed-character tints to keep selected text readable. Light uses slightly
+darker diff text to preserve contrast on the chat code-block surface.
 
 Orca 1.4.285 has no public token for the overall native chat canvas. Light
 inherits the app background, `#fbf1c7`. Dark mixes 5% of the app foreground

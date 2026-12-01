@@ -51,8 +51,8 @@
     "--chat-selection-foreground": "#654735",
     "--text-link": "#45707a",
     "--editor-selection": "rgba(193, 74, 74, 0.18)",
-    "--diff-added": "#6c782e",
-    "--diff-removed": "#c14a4a",
+    "--diff-added": "#647026",
+    "--diff-removed": "#bb4444",
     "--git-decoration-added": "#6c782e",
     "--git-decoration-modified": "#b47109",
     "--git-decoration-deleted": "#c14a4a",
@@ -60,8 +60,8 @@
     "--git-decoration-untracked": "#6c782e",
     "--git-decoration-copied": "#4c7a5d",
     "--git-decoration-ignored": "#928374",
-    "--diff-added-background": "#e6e8c7",
-    "--diff-removed-background": "#f9e3bd"
+    "--diff-added-background": "rgba(120, 185, 199, 0.16)",
+    "--diff-removed-background": "rgba(239, 154, 137, 0.16)"
   },
   "tokenColors": [
     {
