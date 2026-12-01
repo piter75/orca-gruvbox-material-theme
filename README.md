@@ -70,16 +70,34 @@ The public repository carries the `orca-plugin` topic for automatic community
 discovery. Check its listing status at
 [onorca.dev/plugins/piter75/orca-gruvbox-material-theme](https://www.onorca.dev/plugins/piter75/orca-gruvbox-material-theme).
 
-## Variants and chat appearance
+## Native chat and selection
+
+The `chat-styling` branch previews the following colors in Orca 1.4.285.
+
+| Role | Dark Medium | Light Medium |
+| --- | --- | --- |
+| User message and code block | `#3a3735` | `#f2e5bc` / `#f4e8be` |
+| Bold text | Material yellow `#d8a657` | Darkened Material red `#a33d3d` |
+| Secondary text | Lightened Material gray `#b1a18c` | `#726559` |
+| Inline code fill, text and border | `#373432` / `#89b482` / `#5a524c` | `#f8edc3` / `#416c51` / `#ddccab` |
+| Chat selection fill and text | `#4f422e` / `#d4be98` | `#f1d9b5` / `#654735` |
+| Editor selection | Material yellow at 22% | Material red at 18% |
+
+Keep **Match terminal interface** off in the chat appearance settings to preview
+these colors with proportional chat text. The editor selection is translucent
+so search matches can show through it.
+
+Orca 1.4.285 has no public token for the overall native chat canvas. Light
+inherits the app background, `#fbf1c7`. Dark mixes 5% of the app foreground
+into the app background, giving approximately `#31302e` beside the uniform
+`#282828` panels.
+[Orca 1.4.285 theme tokens](https://github.com/stablyai/orca/blob/v1.4.285/docs/reference/plugin-theme-tokens.md)
+
+## Variants
 
 The plugin includes the upstream **Material** foreground palette and **Medium**
 background contrast. Soft/Hard backgrounds and Mix/Original foreground palettes
 are not included. Uniform panel backgrounds are the only layout delivered.
-
-Orca applies its own background tint to dark native chat panels. Plugin themes
-cannot override that tint with the current public theme tokens, so chat may
-appear slightly lighter than the sidebars. The plugin does not change chat fonts
-or require matching the terminal interface.
 
 The panel layout was inspired by
 [sainnhe/gruvbox-material-vscode at `91ff2deaecd2e89ec95ab488f4aee3f614f54031`](https://github.com/sainnhe/gruvbox-material-vscode/tree/91ff2deaecd2e89ec95ab488f4aee3f614f54031).
