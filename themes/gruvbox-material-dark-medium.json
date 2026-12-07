@@ -33,7 +33,7 @@
     "--chart-4": "#d3869b",
     "--chart-5": "#e78a4e",
     "--tab-bar": "#282828",
-    "--tab-active": "#45403d",
+    "--tab-active": "#3a3735",
     "--tab-active-foreground": "#d4be98",
     "--tab-active-indicator": "#d8a657",
     "--tab-inactive": "#282828",

@@ -24,7 +24,7 @@ https://github.com/piter75/orca-gruvbox-material-theme
 
 ## UI colors
 
-- Gruvbox fills for active tabs (Dark `bg3`, Light `bg4`), normal/muted tab text, and an accent indicator in Orca versions that render it.
+- Gruvbox fills for active tabs (Dark `bg_statusline2`, Light `bg3`), normal/muted tab text, and an accent indicator in Orca versions that render it.
 - Warm split dividers with an accent-colored hover state.
 - Material blue links, green/red diffs, and Material Git file-status colors.
 - Five chart colors: yellow, green, blue, purple, and orange.
