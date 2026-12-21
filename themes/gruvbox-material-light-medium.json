@@ -3,6 +3,7 @@
   "tokens": {
     "--background": "#fbf1c7",
     "--editor-surface": "#fbf1c7",
+    "--editor-selection": "#d5c4a190",
     "--foreground": "#654735",
     "--card": "#fbf1c7",
     "--card-foreground": "#654735",
@@ -17,6 +18,7 @@
     "--accent": "#eee0b7",
     "--accent-foreground": "#654735",
     "--border": "#ddccab",
+    "--chat-inline-code-border": "#ddccab",
     "--input": "#eee0b7",
     "--ring": "#c14a4a",
     "--sidebar": "#fbf1c7",
@@ -27,6 +29,7 @@
     "--sidebar-ring": "#c14a4a",
     "--worktree-sidebar": "#fbf1c7",
     "--worktree-sidebar-border": "#ddccab",
+    "--worktree-sidebar-section-divider": "#ddccab",
     "--chart-1": "#b47109",
     "--chart-2": "#6c782e",
     "--chart-3": "#45707a",
